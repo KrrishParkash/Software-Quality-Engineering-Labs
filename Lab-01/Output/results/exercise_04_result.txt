@@ -1,0 +1,13 @@
+Exercise 4 – Browser History
+
+**Status:** Successfully Completed
+
+**Test Results:**
+- Google opened successfully.
+- Wikipedia opened successfully.
+- Python.org opened successfully.
+- After two Back operations, the browser returned to Google.
+- After one Forward operation, the browser returned to Wikipedia.
+- Browser session closed successfully.
+
+**Conclusion:** Browser history navigation using Selenium WebDriver worked as expected.
