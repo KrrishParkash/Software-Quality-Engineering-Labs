@@ -1,0 +1,14 @@
+Exercise 6 – Complete Navigation Test
+
+**Status:** Successfully Completed
+
+**Test Results:**
+- Browser window maximized successfully.
+- Google opened successfully, and its title and URL were displayed.
+- Wikipedia opened successfully, and its title and URL were displayed.
+- Back navigation returned to Google.
+- Forward navigation returned to Wikipedia.
+- Refresh operation completed successfully.
+- Browser session closed successfully.
+
+**Conclusion:** All Selenium WebDriver navigation operations performed in this exercise worked as expected.
