@@ -1,0 +1,15 @@
+Exercise 5 – Refresh Verification
+
+**Status:** Successfully Completed
+
+**Website Tested:** Python.org
+
+**Test Results:**
+- Python.org opened successfully.
+- The page title before refresh was "Welcome to Python.org".
+- The browser refreshed successfully.
+- The page title after refresh was "Welcome to Python.org".
+- Both titles were compared and the result was True.
+- Browser session closed successfully.
+
+**Conclusion:** The Selenium refresh command worked correctly, and the page title remained unchanged after refreshing.
