@@ -1,0 +1,18 @@
+Exercise 3 – Three Website Navigation
+
+**Status:** Successfully Completed
+
+**Websites Tested:**
+1. Google
+2. Wikipedia
+3. Python.org
+
+**Test Results:**
+- All three websites opened successfully.
+- Page titles and URLs were displayed.
+- First Back operation returned to Wikipedia.
+- Second Back operation returned to Google.
+- Forward operation returned to Wikipedia.
+- Browser session closed successfully.
+
+**Conclusion:** The Selenium WebDriver navigation commands worked as expected.
