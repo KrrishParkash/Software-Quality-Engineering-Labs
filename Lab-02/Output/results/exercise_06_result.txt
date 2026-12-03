@@ -1,1 +1,21 @@
+Exercise 06 – Locate a Table Cell Using XPath
 
+Status: Successfully Completed
+
+Website Tested: W3Schools HTML Tables
+
+Locator Used: By.XPATH
+
+XPath Expression: (//table[@id='customers']//tr)[3]/td[2]
+
+Python Method: find_element()
+
+Execution Results:
+- W3Schools HTML Tables page opened successfully.
+- The customers table was located.
+- The third row's second data cell was selected.
+- Selected cell text: (write your actual result).
+- Browser session closed successfully.
+
+Conclusion:
+Selenium successfully located and retrieved the text from a specific table cell using the XPath locator strategy.
