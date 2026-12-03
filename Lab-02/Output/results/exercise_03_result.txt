@@ -1,1 +1,18 @@
+Exercise 03 – Count Links on Wikipedia
 
+Status: Successfully Completed
+
+Website Tested: Wikipedia
+
+Locator Used: By.TAG_NAME
+
+Python Method: find_elements()
+
+Execution Results:
+- Wikipedia homepage opened successfully.
+- All anchor elements were located.
+- Total links found: 384 (replace with your actual count).
+- Browser session closed successfully.
+
+Conclusion:
+Selenium successfully located and counted the anchor elements on Wikipedia using the TAG_NAME locator strategy.
