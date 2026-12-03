@@ -1,1 +1,24 @@
+Exercise 04 – Locate Username Field Using Multiple Locators
 
+Status: Successfully Completed
+
+Website Tested: SauceDemo
+
+URL: https://www.saucedemo.com/
+
+Locator Strategies Used:
+- By.ID
+- By.NAME
+- By.CLASS_NAME
+
+Selenium Method: find_element()
+
+Execution Results:
+- SauceDemo login page opened successfully.
+- Username field located using ID.
+- Username field located using NAME.
+- Username field located using CLASS_NAME.
+- Browser session closed successfully.
+
+Conclusion:
+Selenium successfully located the username field using three different locator strategies.
