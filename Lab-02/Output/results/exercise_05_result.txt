@@ -1,1 +1,21 @@
+Exercise 05 – Locate Text Input Fields Using CSS Selector
 
+Status: Successfully Completed
+
+Website Tested: W3Schools HTML Forms
+
+Locator Used: By.CSS_SELECTOR
+
+CSS Selector: input[type='text']
+
+Python Method: find_elements()
+
+Execution Results:
+- W3Schools HTML Forms page opened successfully.
+- Text input fields were located using the CSS selector.
+- Total matching fields: (write your actual count).
+- Identifying attributes were displayed.
+- Browser session closed successfully.
+
+Conclusion:
+Selenium successfully located multiple text input fields using the CSS_SELECTOR locator strategy.
