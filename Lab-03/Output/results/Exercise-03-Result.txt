@@ -1,0 +1,19 @@
+SOFTWARE QUALITY ENGINEERING
+LAB 03 – INTERACTING WITH FORM ELEMENTS
+
+Exercise 03: Registration Form Basics
+
+Execution Status: PASSED
+
+Test Data:
+First Name: krrish
+Last Name: parkash
+Email: krrishparkash90.com
+Mobile: 3001234567
+Gender: Male
+
+Verification: PASSED
+
+Conclusion:
+The registration form was successfully filled using Selenium WebDriver.
+All entered values were verified successfully.
