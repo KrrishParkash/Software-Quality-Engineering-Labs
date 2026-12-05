@@ -1,0 +1,19 @@
+
+SOFTWARE QUALITY ENGINEERING
+LAB 05 - WAITING MECHANISMS (BASIC)
+
+EXERCISE 01: IMPLICIT WAIT
+
+Program: exercise_01.py
+Website: https://demoqa.com/dynamic-properties
+
+OUTPUT:
+Button Text: Will enable 5 seconds
+Button Located Successfully: True
+Verification: PASSED
+Browser session closed.
+
+RESULT: PASSED
+
+CONCLUSION:
+The implicit wait exercise successfully located the dynamic button on the DemoQA webpage. This demonstrates how Selenium's implicit wait helps when locating web elements.
