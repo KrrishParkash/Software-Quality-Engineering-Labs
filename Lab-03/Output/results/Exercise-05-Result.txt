@@ -1,0 +1,19 @@
+SOFTWARE QUALITY ENGINEERING
+LAB 03 – INTERACTING WITH FORM ELEMENTS
+
+Exercise 05: Radio Button Selection
+
+Execution Status: PASSED
+
+Test Results:
+Male Selected: True
+Female Selected: False
+
+After Selecting Female:
+Male Selected: False
+Female Selected: True
+
+Verification: PASSED
+
+Conclusion:
+The radio buttons were successfully selected and verified using Selenium WebDriver. Selecting Female automatically deselected Male.
