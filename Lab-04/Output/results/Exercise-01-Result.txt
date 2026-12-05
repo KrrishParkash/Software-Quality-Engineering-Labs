@@ -1,0 +1,14 @@
+SOFTWARE QUALITY ENGINEERING
+LAB 04 – HANDLING ALERTS & POP-UPS
+
+Exercise 01: Simple Alert Handling
+
+Execution Status: PASSED
+
+Test Results:
+Alert Text: You clicked a button
+Alert accepted: Yes
+Verification: PASSED
+
+Conclusion:
+The simple JavaScript alert was successfully handled using Selenium WebDriver. The alert message was read and the alert was accepted.
