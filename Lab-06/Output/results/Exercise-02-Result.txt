@@ -1,0 +1,22 @@
+
+SOFTWARE QUALITY ENGINEERING
+LAB 06 - TAKING SCREENSHOTS
+
+EXERCISE 02: ELEMENT SCREENSHOT
+
+Program: exercise_02.py
+Website: https://www.google.com
+
+OUTPUT:
+Element Screenshot saved.
+Element Located Successfully: True
+Verification: PASSED
+Browser session closed.
+
+Screenshot File:
+Exercise-02-Element-Screenshot.png
+
+RESULT: PASSED
+
+CONCLUSION:
+The exercise successfully located Google's search box and captured only that element as an image using Selenium WebDriver.
