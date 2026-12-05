@@ -5,7 +5,7 @@
 To capture a browser screenshot using Selenium WebDriver and understand different screenshot methods.
 
 ## Website
-https://www.wikipedia.org
+https://www.google.com
 
 ## Selenium Concepts Used
 - `save_screenshot()` – Saves the browser screenshot as an image file.
@@ -15,7 +15,7 @@ https://www.wikipedia.org
 
 ## Procedure
 1. Launch Google Chrome using Selenium WebDriver.
-2. Open the Wikipedia website.
+2. Open the Google website.
 3. Maximize the browser window.
 4. Wait for two seconds.
 5. Capture and save the browser screenshot.
@@ -24,8 +24,7 @@ https://www.wikipedia.org
 8. Close the browser.
 
 ## Expected Result
-The program should save `wikipedia_screenshot.png` and successfully capture screenshot data using the Base64 and PNG methods.
+The program should save `google_screenshot.png` and successfully capture screenshot data using Base64 and PNG methods.
 
 ## Conclusion
 This exercise demonstrates how Selenium WebDriver captures browser screenshots and returns screenshot data in different formats.
-
