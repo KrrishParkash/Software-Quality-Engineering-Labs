@@ -1,0 +1,23 @@
+
+SOFTWARE QUALITY ENGINEERING
+LAB 06 - TAKING SCREENSHOTS
+
+EXERCISE 03: SCREENSHOT ON TEST FAILURE
+
+Program: exercise_03.py
+Website: https://www.google.com
+
+OUTPUT:
+Page Title: Google
+Verification: PASSED
+
+Ran 1 test
+OK
+
+RESULT: PASSED
+
+Screenshot File:
+Exercise-03-Test-Passed.png
+
+CONCLUSION:
+The unittest program successfully verified the Google page title. The program also contains failure-handling logic to capture a screenshot when an assertion fails. The failure screenshot was not generated during this successful test.
