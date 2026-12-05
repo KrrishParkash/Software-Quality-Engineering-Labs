@@ -1,0 +1,10 @@
+EXERCISE 1: Required Field Validation
+
+Website: https://demoqa.com/automation-practice-form
+
+Border color: rgb(222, 226, 230)
+First Name Field Visible: True
+Required Field Validation: True
+
+Verification: PASSED
+Browser session closed.
