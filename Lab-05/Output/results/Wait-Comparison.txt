@@ -1,0 +1,28 @@
+
+SOFTWARE QUALITY ENGINEERING
+LAB 05 - WAITING MECHANISMS (BASIC)
+
+COMPARISON: IMPLICIT WAIT VS EXPLICIT WAIT
+
+1. IMPLICIT WAIT
+Implicit wait tells Selenium to wait for an element when searching for it. It applies globally to element searches.
+
+In Exercise 01, Selenium successfully located the dynamic button.
+
+Result: PASSED
+
+2. EXPLICIT WAIT
+Explicit wait tells Selenium to wait for a particular condition before continuing.
+
+In Exercise 02, Selenium waited until the button became clickable and the color-change element became visible.
+
+Result: PASSED
+
+3. DIFFERENCE
+- Implicit wait applies globally to element searches.
+- Explicit wait applies to a specific element and condition.
+- Explicit wait gives more control over dynamic web elements.
+- Both waits help Selenium handle timing differences on webpages.
+
+CONCLUSION:
+Both waiting mechanisms were demonstrated successfully. Explicit wait was useful for checking specific conditions, while implicit wait was used for locating an element.
