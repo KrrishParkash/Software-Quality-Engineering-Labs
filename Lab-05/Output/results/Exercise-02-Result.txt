@@ -1,0 +1,20 @@
+
+SOFTWARE QUALITY ENGINEERING
+LAB 05 - WAITING MECHANISMS (BASIC)
+
+EXERCISE 02: EXPLICIT WAIT
+
+Program: exercise_02.py
+Website: https://demoqa.com/dynamic-properties
+
+OUTPUT:
+Button clicked after it became clickable.
+Color Change Element Visible: True
+Color Change Element Text: Color Change
+Verification: PASSED
+Browser session closed.
+
+RESULT: PASSED
+
+CONCLUSION:
+The explicit wait exercise successfully waited until the button became clickable and the color-change element became visible. This demonstrates how explicit waits handle dynamic web elements in Selenium.
