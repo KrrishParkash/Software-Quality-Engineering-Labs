@@ -1,0 +1,17 @@
+EXERCISE 3: Phone Number Validation
+
+Website: https://demoqa.com/automation-practice-form
+
+Test Input: abc123xyz
+Actual Field Value: abc123xyz
+Maximum Length: 10
+Alphabetic Characters Accepted: True
+
+Verification: FAILED
+
+Finding:
+The phone number field accepted alphabetical characters.
+The field has a maximum length of 10 characters, but it does not
+prevent alphabetic input.
+
+Browser session closed.
