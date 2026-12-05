@@ -1,0 +1,25 @@
+EXERCISE 2: Email Format Validation
+
+Website: https://demoqa.com/automation-practice-form
+
+Email: notanemail
+Valid: False
+Validation Message: Please match the requested format.
+
+Email: missing@
+Valid: False
+Validation Message: Please match the requested format.
+
+Email: @nodomain.com
+Valid: False
+Validation Message: Please match the requested format.
+
+Email: user@.com
+Valid: False
+Validation Message: Please match the requested format.
+
+Valid Email: test@example.com
+Valid Email Accepted: True
+
+Verification: PASSED
+Browser session closed.
