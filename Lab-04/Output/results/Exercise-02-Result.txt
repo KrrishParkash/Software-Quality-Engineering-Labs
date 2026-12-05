@@ -1,0 +1,16 @@
+SOFTWARE QUALITY ENGINEERING
+LAB 04 – HANDLING ALERTS & POP-UPS
+
+Exercise 02: Confirm Dialog Handling
+
+Execution Status: PASSED
+
+Test Results:
+Confirm Text: Do you confirm action?
+Confirm Dialog: Dismissed
+Page Result: You selected Cancel
+
+Verification: PASSED
+
+Conclusion:
+The confirmation dialog was successfully handled using Selenium WebDriver. The Cancel option was selected, and the webpage displayed the correct cancellation result.
