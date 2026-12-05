@@ -1,0 +1,23 @@
+
+SOFTWARE QUALITY ENGINEERING
+LAB 06 - TAKING SCREENSHOTS
+
+EXERCISE 01: FULL PAGE / BROWSER SCREENSHOT
+
+Program: exercise_01.py
+Website: https://www.google.com
+
+OUTPUT:
+Screenshot saved.
+Base64 Screenshot Captured: True
+PNG Screenshot Captured: True
+Verification: PASSED
+Browser session closed.
+
+Screenshot File:
+Exercise-01-Browser-Screenshot.png
+
+RESULT: PASSED
+
+CONCLUSION:
+The exercise successfully captured a browser screenshot using Selenium WebDriver. It also captured screenshot data in Base64 and PNG formats.
