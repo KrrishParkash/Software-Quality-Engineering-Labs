@@ -1,0 +1,17 @@
+SOFTWARE QUALITY ENGINEERING
+LAB 03 – INTERACTING WITH FORM ELEMENTS
+
+Exercise 04: Checkbox State Verification
+
+Execution Status: PASSED
+
+Test Results:
+Initial State: False
+After First Click: True
+After Second Click: False
+
+Verification: PASSED
+
+Conclusion:
+The checkbox was successfully clicked using Selenium WebDriver. Its state changed after the first 
+click and returned to itsoriginal state after the second click.
