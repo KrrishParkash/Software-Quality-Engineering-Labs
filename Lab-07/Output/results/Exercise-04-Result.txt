@@ -1,0 +1,10 @@
+EXERCISE 4: Password Confirmation Validation
+
+Testing Environment: Local HTML registration form
+
+Password Entered: Password123
+Confirm Password Entered: Different123
+Validation Message: Passwords do not match
+
+Verification: PASSED
+Browser session closed.
