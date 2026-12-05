@@ -1,0 +1,17 @@
+SOFTWARE QUALITY ENGINEERING
+LAB 04 – HANDLING ALERTS & POP-UPS
+
+Exercise 03: Prompt Dialog Handling
+
+Execution Status: PASSED
+
+Test Results:
+Prompt Message: Please enter your name
+Entered Name: Krrish Parkash
+Prompt Accepted: Yes
+Prompt Response: You entered Krrish Parkash
+
+Verification: PASSED
+
+Conclusion:
+The JavaScript prompt was successfully handled using Selenium WebDriver. The student's name was entered, the prompt was accepted, and the webpage displayed the correct response.
