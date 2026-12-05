@@ -1,0 +1,17 @@
+SOFTWARE QUALITY ENGINEERING
+LAB 03 – INTERACTING WITH FORM ELEMENTS
+
+Exercise 06: Dropdown Selection
+
+Execution Status: PASSED
+
+Test Results:
+Selected by Visible Text: Option 1
+Selected by Index: Option 2
+Selected by Value: Option 1
+
+Verification: PASSED
+
+Conclusion:
+The dropdown was successfully controlled using Selenium WebDriver. 
+All three selection methods worked correctly: visible text, index, and value.
